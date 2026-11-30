@@ -1,1 +1,2 @@
 - [x] Two Sum (2026-11-29)
+- [x] Best Time to Buy and Sell Stock (2026-11-29)
