@@ -4,3 +4,4 @@
 - [x] Product of Array Except Self (2026-11-30)
 - [x] Maximum Subarray (2026-11-30)
 - [x] Maximum Product Subarray (2026-11-30)
+- [x] Find Minimum in Rotated Sorted Array (2026-12-01)
