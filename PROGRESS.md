@@ -6,3 +6,4 @@
 - [x] Maximum Product Subarray (2026-11-30)
 - [x] Find Minimum in Rotated Sorted Array (2026-12-01)
 - [x] Search in Rotated Sorted Array (2026-12-01)
+- [x] 3Sum (2026-12-01)
