@@ -7,3 +7,4 @@
 - [x] Find Minimum in Rotated Sorted Array (2026-12-01)
 - [x] Search in Rotated Sorted Array (2026-12-01)
 - [x] 3Sum (2026-12-01)
+- [x] Container With Most Water (2026-12-01)
