@@ -11,3 +11,4 @@
 - [x] Valid Anagram (2026-12-02)
 - [x] Valid Parentheses (2026-12-02)
 - [x] Valid Palindrome (2026-12-02)
+- [x] Longest Substring Without Repeating Characters (2026-12-02)
