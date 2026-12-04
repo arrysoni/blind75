@@ -14,3 +14,4 @@
 - [x] Longest Substring Without Repeating Characters (2026-12-02)
 - [x] Longest Repeating Character Replacement (2026-12-03)
 - [x] Group Anagrams (2026-12-03)
+- [x] Reverse Linked List (2026-12-03)
